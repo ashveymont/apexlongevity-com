@@ -119,7 +119,7 @@ export function IntakeForm() {
   const labelBase = "block font-sans text-[11px] uppercase tracking-[0.08em] text-apex-muted mb-2";
 
   return (
-    <section id="intake" className="bg-apex-navy pt-14 pb-10 px-6 md:px-20">
+    <section id="intake" className="bg-[#0F172A] pt-8 pb-8 px-6 md:px-20">
       <div className="mx-auto max-w-5xl">
         <div className="mx-auto max-w-3xl text-center">
           <div className="flex items-center justify-center gap-4">
@@ -155,7 +155,7 @@ export function IntakeForm() {
           </ul>
         </div>
 
-        <div className="mt-12 flex justify-center">
+        <div className="mt-8 flex justify-center">
           <div className="w-full max-w-[640px] rounded-lg border border-white/10 bg-apex-white p-10 shadow-sm">
           {submitted ? (
             <div className="flex min-h-[420px] flex-col items-center justify-center text-center">
@@ -269,11 +269,7 @@ export function IntakeForm() {
 
                 <button
                   type="submit"
-                  className={cn(
-                    "mt-2 w-full rounded-sm bg-apex-navy py-4",
-                    "font-sans text-[12px] uppercase tracking-[0.14em] text-white",
-                    "transition-colors duration-200 hover:bg-[#1e293b]"
-                  )}
+                  className="w-full bg-[#0F172A] text-white font-sans text-xs uppercase tracking-[0.14em] py-4 rounded-sm hover:bg-[#1e293b] transition-colors duration-200 mt-8"
                 >
                   Request My Discovery Call →
                 </button>
