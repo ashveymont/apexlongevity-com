@@ -87,7 +87,7 @@ export function ApexHero() {
               alt="Executive architecture — Apex Longevity MD"
               fill
               priority
-              src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1800&q=85&fit=crop"
+              src="/new-hero-image.png"
               style={{ objectFit: "cover" }}
               className="brightness-75"
             />
