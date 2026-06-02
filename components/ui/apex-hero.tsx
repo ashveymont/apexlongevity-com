@@ -37,16 +37,16 @@ export function ApexHero() {
           Book Your Complimentary Discovery Call
         </a>
 
-        <div className="relative z-10 flex h-full w-full flex-col justify-between p-6 md:p-12 text-white mix-blend-difference">
+        <div className="relative z-10 flex h-full w-full flex-col justify-between p-6 md:p-12 text-white">
           <div className="flex items-start justify-between w-full">
             <div className="flex items-center gap-3">
-              <div className="mix-blend-normal rounded-md bg-apex-white/90 px-4 py-3 backdrop-blur-sm">
+              <div className="rounded-md bg-apex-white/90 px-4 py-3 backdrop-blur-sm">
                 <Image
                   src="/new-apex-logo.svg"
                   alt="Apex Longevity MD logo"
-                  width={2400}
-                  height={800}
-                  className="h-28 w-auto max-w-[80vw] md:h-40"
+                  width={360}
+                  height={120}
+                  className="h-14 w-auto md:h-16"
                   priority
                 />
               </div>
@@ -55,7 +55,7 @@ export function ApexHero() {
             <p
               className={cn(
                 "w-[45vw] text-right font-sans text-[1.4vw] leading-relaxed",
-                "tracking-wide mix-blend-difference hidden md:block"
+                "tracking-wide hidden md:block"
               )}
             >
               Physician-led longevity medicine for professionals
@@ -67,7 +67,7 @@ export function ApexHero() {
             <h1
               className={cn(
                 "font-display font-normal leading-[0.92] tracking-[-0.02em]",
-                "text-[8vw] md:text-[5.5vw] uppercase mix-blend-difference max-w-[80vw]"
+                "text-[8vw] md:text-[5.5vw] uppercase max-w-[80vw]"
               )}
             >
               The Future Of Health
@@ -75,7 +75,7 @@ export function ApexHero() {
               <em className="not-italic">Isn&apos;t Reactive.</em>
             </h1>
 
-            <span className="mt-6 font-sans text-xs tracking-[0.1em] uppercase opacity-70 mix-blend-difference">
+            <span className="mt-6 font-sans text-xs tracking-[0.1em] uppercase opacity-70">
               Complimentary · 20 Minutes
             </span>
           </div>
@@ -87,10 +87,11 @@ export function ApexHero() {
               alt="Executive architecture — Apex Longevity MD"
               fill
               priority
-              src="/heroimage.jpeg"
+              src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1800&q=85&fit=crop"
               style={{ objectFit: "cover" }}
-              className="brightness-90"
+              className="brightness-75"
             />
+            <div className="absolute inset-0 bg-apex-navy/15" />
           </motion.div>
         </div>
       </div>
